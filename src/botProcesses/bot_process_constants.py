@@ -193,6 +193,12 @@ icons_furigana = {
     "✈️": "ひこうき",
     "🧤": "てぶくろ",
     "😪 🥱 💤": "ねむい",
+    "🚈": "ライトレール",
+    "🎣": "つり",
+    "🏕️": "キャンプ",
+    "⛩️️": "じんじゃ",
+    "🧑‍🎤": "かしゅ",
+    "🍺": "ビール",
     "💰": "おかね",
     "💵": "ドル",
     "💷": "ポンド",
@@ -320,6 +326,9 @@ icons_kanji = {
     "✈️": "飛行機",
     "🧤": "手袋",
     "😪 🥱 💤": "眠い",
+    "🎣": "釣り",
+    "⛩️️": "神社",
+    "🧑‍🎤": "歌手",
     "💰": "お金",
     "💴": "円"
 
@@ -451,6 +460,11 @@ vc_vocab_furigana = {
     "ひこうき": "hikouki.mp3",
     "てぶくろ": "tebukuro.mp3",
     "ねむい": "nemui.mp3",
+    "つり": "tsuri.mp3",
+    "キャンプ": "kyanpu.mp3",
+    "じんじゃ": "jinja.mp3",
+    "かしゅ": "kashu.mp3",
+    "ビール": "biiru.mp3",
     "おかね": "okane.mp3",
     "えん": "en.mp3"
 }
@@ -527,6 +541,9 @@ vc_vocab_kanji = {
     "飛行機": "hikouki.mp3",
     "手袋": "tebukuro.mp3",
     "眠い": "nemui.mp3",
+    "釣り": "tsuri.mp3",
+    "神社": "jinja.mp3",
+    "歌手": "kashu.mp3",
     "お金": "okane.mp3",
     "円": "en.mp3"
 }
@@ -629,6 +646,11 @@ vc_vocab_english = {
     "Airplane": "hikouki.mp3",
     "Gloves": "tebukuro.mp3",
     "Sleepy": "nemui.mp3",
+    "Fishing": "tsuri.mp3",
+    "Camp": "kyanpu.mp3",
+    "Shrine": "jinja.mp3",
+    "Singer": "kashu.mp3",
+    "Beer": "biiru.mp3",
     "Money": "okane.mp3",
     "Yen": "en.mp3"
 }
